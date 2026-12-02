@@ -1,36 +1,42 @@
+# Shubham Sangwan — AI Engineer
 
-<h1 align="center">Hey there 👋 I am Shubham Sangwan  </h1>
+**Advanced Application Engineering Analyst at Accenture, deployed at Meta Reality Labs (Hyderabad)** — building Flex AI, a RAG-powered LLM assistant for Reality Labs.
 
-   [![Typing SVG](https://readme-typing-svg.herokuapp.com?center=true&lines=Fullstack+Developer+%26+ML+Enthusiast)](https://git.io/typing-svg)
+🌐 **Portfolio:** [shubhamsangwan01.github.io/Portfolio_Website](https://shubhamsangwan01.github.io/Portfolio_Website/)
 
----
+## What I work on
 
-<h2> About Me</h2>
+- **RAG & LLM systems** — retrieval quality, generation quality, and the evaluation tooling that measures how these systems actually behave
+- **Production AI engineering** — data pipelines, APIs, and services that hold up under real use
+- **Computer vision** — face-recognition systems, real-time detection, edge deployment
 
-As an inquisitive tech and science enthusiast, I'm always eager to explore the latest breakthroughs in the world of AI & ML. I'm also a competitive programming aficionado who loves to tackle complex challenges and sharpen my skills. Lately, I've been dedicating myself to mastering FullStack Machine Learning, focusing on building robust, end-to-end systems.
+## Selected projects
 
+- **[EEG Motor Imagery BCI](https://github.com/shubhamSangwan01/eeg-motor-imagery-bci)** — decoding imagined movement from EEG signals (BCI Competition IV-2a via MOABB, MNE-Python, CSP+LDA baseline → EEGNet). *In progress — starting Dec 7, scaffold live.*
+- **Ryu 2.0** — a personal AI orchestrator: tiered model routing, long-term memory, proactive scheduling (private repo)
+- **[SmartChatAppSocket](https://github.com/shubhamSangwan01/SmartChatAppSocket)** — real-time chat application built on Socket.IO
+- **[Portfolio website](https://github.com/shubhamSangwan01/Portfolio_Website)** — this site's source; scroll-driven, single-file, no build step
 
-__CS Undergrad, Vellore Institute of Technology, Bhopal (2020 - 2024)__
+## Background
 
----
-**TechStack:**
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" height="40" style="vertical-align:top; margin:4px">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" height="40" style="vertical-align:top; margin:4px">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" height="40" style="vertical-align:top; margin:4px">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" height="40" style="vertical-align:top; margin:4px">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" height="40" style="vertical-align:top; margin:4px">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" height="40" style="vertical-align:top; margin:4px">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="40" style="vertical-align:top; margin:4px">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="40" style="vertical-align:top; margin:4px">
-  <img src="dbeaver.png" alt="DBeaver" height="40" style="vertical-align:top; margin:4px">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="Grafana" height="40" style="vertical-align:top; margin:4px">
-  <img src="github.jpg" alt="GitHub" height="40" style="vertical-align:top; margin:4px; background:purple">
-  <img src="flask.png" alt="Flask" height="40" style="vertical-align:top; margin:4px">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" height="40" style="vertical-align:top; margin:4px">
-</p>
+- **Meta Reality Labs** (via Accenture) — Flex AI: RAG-powered LLM assistant, evaluation tooling
+- **FaceIntel Technologies** — computer-vision face recognition; replaced static matching with a dynamic-threshold approach (Mar–Sep 2024)
+- **Perspect AI** — Python Developer Intern: API monitoring tooling and client integrations (2022)
+- **B.Tech CSE, VIT Bhopal** (2024)
 
-<h3 align="left">Connect with me!:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/shubham-sangwan01/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ashish-kumar-19bb3611b" height="30" width="40" /></a>
-</p>
+## Research interests
+
+RAG evaluation and reliability · faithfulness detection · judge validity · calibration and selective prediction · Japanese/multilingual RAG benchmarks
+
+## Japan path
+
+Learning Japanese (JLPT N5 — December 2026) · TOEFL iBT C1 · building toward a research-driven AI engineering career in Japan.
+
+## Tech
+
+Python · PyTorch · scikit-learn · FastAPI · Flask · SQL · Docker · Linux · Git · AWS
+*Currently learning: MNE-Python, MOABB*
+
+## Connect
+
+[Portfolio](https://shubhamsangwan01.github.io/Portfolio_Website/) · [LinkedIn](https://www.linkedin.com/in/shubham-sangwan01/) · [GitHub](https://github.com/shubhamSangwan01)
