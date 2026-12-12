@@ -12,7 +12,7 @@
 
 ## Selected projects
 
-- **[EEG Motor Imagery BCI](https://github.com/shubhamSangwan01/eeg-motor-imagery-bci)** — decoding imagined movement from EEG signals (BCI Competition IV-2a via MOABB, MNE-Python, CSP+LDA baseline → EEGNet). *In progress — starting Dec 7, scaffold live.*
+- **[EEG Motor Imagery BCI](https://github.com/shubhamSangwan01/eeg-motor-imagery-bci)** — decoding imagined movement from EEG signals (BCI Competition IV-2a via MOABB, MNE-Python, CSP+LDA baseline → EEGNet). *In progress — scaffold live; first hands-on session next.*
 - **Ryu 2.0** — a personal AI orchestrator: tiered model routing, long-term memory, proactive scheduling (private repo)
 - **[SmartChatAppSocket](https://github.com/shubhamSangwan01/SmartChatAppSocket)** — real-time chat application built on Socket.IO
 - **[Portfolio website](https://github.com/shubhamSangwan01/Portfolio_Website)** — this site's source; scroll-driven, single-file, no build step
@@ -30,7 +30,7 @@ RAG evaluation and reliability · faithfulness detection · judge validity · ca
 
 ## Japan path
 
-Learning Japanese (JLPT N5 — December 2026) · TOEFL iBT C1 · building toward a research-driven AI engineering career in Japan.
+Learning Japanese (JLPT N5 taken 6 Dec 2026, results expected late Jan 2027; N4 study next) · TOEFL iBT C1 · building toward a research-driven AI engineering career in Japan.
 
 ## Tech
 
